@@ -1724,5 +1724,21 @@
    "BUY \u2014 KRISHNADEF NEW HIGH \u20b91525.4 &gt; trigger \u20b91398.6 on 3.8\u00d7 vol \u00b7 initial stop loss \u2248 \u20b91287",
    "SKYGOLD above trigger on weak vol (1.1\u00d7): unconfirmed, wait"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "fetched": 15,
+  "of": 16,
+  "alerts": [
+   "SELL \u2014 ATLANTAELE STOP-LOSS HIT \u20b91381.4 \u2264 \u20b91500: exit / review",
+   "SELL \u2014 KSOLVES closed below 50-DMA (\u20b9223.4) & 200-DMA: reduce / exit",
+   "SELL \u2014 JSLL closed below 50-DMA (\u20b9372.3) & 200-DMA: reduce / exit",
+   "SELL \u2014 NAM-INDIA STOP-LOSS HIT \u20b9977.5 \u2264 \u20b91114: exit / review",
+   "NAVINFLUOR above pivot on weak vol (0.6\u00d7): unconfirmed, wait",
+   "APPROACHING \u2014 BAJAJ-AUTO \u20b910150.0, -1.4% from pivot \u20b910298.0",
+   "RADICO above pivot on weak vol (0.7\u00d7): unconfirmed, wait",
+   "KRISHNADEF above trigger on weak vol (0.9\u00d7): unconfirmed, wait",
+   "SKYGOLD above trigger on weak vol (0.6\u00d7): unconfirmed, wait"
+  ]
  }
 ]
