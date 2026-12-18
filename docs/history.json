@@ -1839,5 +1839,21 @@
    "KRISHNADEF above trigger on weak vol (0.3\u00d7): unconfirmed, wait",
    "SKYGOLD above trigger on weak vol (0.2\u00d7): unconfirmed, wait"
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "fetched": 16,
+  "of": 16,
+  "alerts": [
+   "SELL \u2014 ATLANTAELE STOP-LOSS HIT \u20b91342.8 \u2264 \u20b91500: exit / review",
+   "SELL \u2014 KSOLVES closed below 50-DMA (\u20b9215.7) & 200-DMA: reduce / exit",
+   "SELL \u2014 JSLL closed below 50-DMA (\u20b9340.5) & 200-DMA: reduce / exit",
+   "SELL \u2014 NAM-INDIA STOP-LOSS HIT \u20b9997.2 \u2264 \u20b91114: exit / review",
+   "NAVINFLUOR above pivot on weak vol (0.7\u00d7): unconfirmed, wait",
+   "BAJAJ-AUTO above pivot on weak vol (0.9\u00d7): unconfirmed, wait",
+   "BUY \u2014 RADICO BREAKOUT \u20b94270.0 &gt; pivot \u20b94161.8 on 3.3\u00d7 vol \u00b7 initial stop loss \u2248 \u20b93829",
+   "KRISHNADEF above trigger on weak vol (0.7\u00d7): unconfirmed, wait",
+   "SKYGOLD above trigger on weak vol (0.3\u00d7): unconfirmed, wait"
+  ]
  }
 ]
